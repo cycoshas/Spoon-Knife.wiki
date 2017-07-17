@@ -10,3 +10,5 @@ To integrate Quickbooks Online with Magento there are several  applications av
 
 Cloud Cart:
 One of the mostly used solution to integrate Magento  with Quickbooks Online is “Cloud Cart Connector“ this app  will help you in connecting Magento with Quickbooks,  and is not only integrate Magento but also other major E-commerce platforms like Woo-Commerce and  Big-Commerce, it will allow you to connect your Magento  through your Quickbooks and Quickbooks online easily,  it will turn your orders into invoices and invoices into receipts or orders into receipts in Quickbooks, Real Time processing of inventory make you self-available and self-sufficient .There is also [quickbook support phone number](https://quickbooksnumber.com/), where you can discuss about any query regarding qucikbook
+
+You can also read regarding [SEO Article Writing](www.publishedseo.com) 
