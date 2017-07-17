@@ -12,6 +12,6 @@ Certainly The juiciest sales are the ones which, at good season, arrive such as 
 Wait for That post-season
 There are tons of items which do not carry on sale until after their time, however, the discounts are often bigger. You may find for up to 80% off in off season, and also greater than that can come. If you wait patiently until those Labor Day earnings, equipment, such as grills, opt for half off or longer. The downside: at that time your inventory will be picked over, so you will need to take what's left. By beginning to consider two weeks after this summer season has begun, in case you do not want to get stuck with the dregs, then you can dig a bit. At that time retailers could have begun to shed prices on slow-moving items, states includes editor at DealNews, Benjamin Glaser.
 
-Follow the Cashback.in
+Follow the Discount Deals
 
-This season follow some top deals and coupons website to get get tremendous [Discount offers on mobile](https://cashbackoffer.in/flipkart-mobile-app-discount-offers/) , tablets , television , kitchen appliances, cameras , laptop etc.
+This season follow some top deals and coupons website to get tremendous [Discount offers on mobile](https://cashbackoffer.in/flipkart-mobile-app-discount-offers/) , tablets , television , kitchen appliances, cameras , laptop etc.
